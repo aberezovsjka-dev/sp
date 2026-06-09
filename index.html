@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вхід та Реєстрація</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container" id="container">
+        
+        <div class="form-container sign-up-container">
+            <form id="signUpForm">
+                <h1>Створити акаунт</h1>
+                <div class="social-container">
+                    <a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social"><i class="fab fa-google"></i></a>
+                    <a href="#" class="social"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <span>або використайте email для реєстрації</span>
+                <div class="infield">
+                    <input type="text" placeholder="Ім'я" required id="regName"/>
+                    <label></label>
+                </div>
+                <div class="infield">
+                    <input type="email" placeholder="Email" required id="regEmail"/>
+                    <label></label>
+                </div>
+                <div class="infield">
+                    <input type="password" placeholder="Пароль" required id="regPassword"/>
+                    <label></label>
+                </div>
+                <button type="submit">Зареєструватися</button>
+            </form>
+        </div>
+
+        <div class="form-container sign-in-container">
+            <form id="signInForm">
+                <h1>Увійти в кабінет</h1>
+                <div class="social-container">
+                    <a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social"><i class="fab fa-google"></i></a>
+                    <a href="#" class="social"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <span>або використайте свій акаунт</span>
+                <div class="infield">
+                    <input type="email" placeholder="Email" required id="loginEmail"/>
+                    <label></label>
+                </div>
+                <div class="infield">
+                    <input type="password" placeholder="Пароль" required id="loginPassword"/>
+                    <label></label>
+                </div>
+                <a href="#" class="forgot">Забули пароль?</a>
+                <button type="submit">Увійти</button>
+            </form>
+        </div>
+
+        <div class="overlay-container">
+            <div class="overlay">
+                <div class="overlay-panel overlay-left">
+                    <h2>З поверненням!</h2>
+                    <p>Щоб залишатися на зв'язку з нами, будь ласка, авторизуйтесь за допомогою ваших даних</p>
+                    <button class="ghost" id="signIn">Увійти</button>
+                </div>
+                <div class="overlay-panel overlay-right">
+                    <h2>Привіт, друже!</h2>
+                    <p>Введіть свої персональні дані та почніть роботу з нашим сервісом</p>
+                    <button class="ghost" id="signUp">Зареєструватися</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
